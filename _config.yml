@@ -19,7 +19,7 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Charles Stern
-email: charless@earthranger.com
+email: charles@coastrange.dev
 description: >- # this means to ignore newlines until "baseurl:"
   I am a software engineer specializing in Python and cloud-native earth science.
 baseurl: "" # the subpath of your site, e.g. /blog
