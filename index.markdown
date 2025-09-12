@@ -16,9 +16,12 @@ table, th, td {
     <img src="/assets/headshot.jpg"/>
     </td>
     <td>
-    👋 I am a software engineer in LDEO's
-    <a href="https://ocean-transport.github.io/people.html#charles-stern">Ocean Transport Group</a>,
-    where I work on <a href="https://pangeo-forge.org">Pangeo Forge</a>,
+    👋 I am a software engineer at <a href="http://allenai.org">Ai2</a>
+    leading backend and distributed data processing systems
+    design for <a href="https://app.ecoscope.io/">Ecoscope</a> as part of the
+    <a href="https://www.earthranger.com/">EarthRanger</a> team.
+    Previously, I worked at <a href="https://lamont.columbia.edu/">LDEO</a>,
+    as the lead developer on <a href="https://pangeo-forge.org">Pangeo Forge</a>,
     a cloud-native data repository for ocean, weather, and climate science.
     </td>
   </tr>
