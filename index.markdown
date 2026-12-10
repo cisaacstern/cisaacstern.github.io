@@ -17,8 +17,7 @@ table, th, td {
     </td>
     <td>
     👋 I am a software engineer at <a href="http://allenai.org">Ai2</a>
-    leading backend and distributed data processing systems
-    design for <a href="https://app.ecoscope.io/">Ecoscope</a> as part of the
+    on the
     <a href="https://www.earthranger.com/">EarthRanger</a> team.
     Previously, I worked at <a href="https://lamont.columbia.edu/">LDEO</a>,
     as the lead developer on <a href="https://pangeo-forge.org">Pangeo Forge</a>,
